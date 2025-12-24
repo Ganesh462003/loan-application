@@ -1,0 +1,252 @@
+/* ======================
+   GLOBAL STYLES
+====================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f7fb;
+  color: #333;
+}
+
+section {
+  padding: 60px 80px;
+}
+
+h1, h2, h3 {
+  color: #0a2540;
+}
+
+p {
+  color: #555;
+  line-height: 1.6;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+}
+
+/* ======================
+   HERO SECTION
+====================== */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, #0a58ca, #003d99);
+  color: white;
+  padding: 80px;
+  border-radius: 0 0 40px 40px;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #e6e6e6;
+}
+
+.hero button {
+  background-color: #ffcc00;
+  color: #003d99;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.hero img {
+  width: 420px;
+}
+
+/* ======================
+   LOAN TYPES
+====================== */
+.loan-types h2 {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.loan-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.loan-card {
+  background: white;
+  width: 260px;
+  padding: 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.loan-card:hover {
+  transform: translateY(-8px);
+}
+
+.loan-card img {
+  width: 70px;
+  margin-bottom: 20px;
+}
+
+/* ======================
+   WHY CHOOSE US
+====================== */
+.why {
+  background-color: #ffffff;
+  text-align: center;
+}
+
+.why-items {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin-top: 40px;
+}
+
+.why-item img {
+  width: 60px;
+  margin-bottom: 15px;
+}
+
+/* ======================
+   HOW IT WORKS
+====================== */
+.steps {
+  background-color: #f0f4ff;
+}
+
+.steps ol {
+  max-width: 600px;
+  margin: auto;
+  font-size: 18px;
+}
+
+.steps li {
+  margin-bottom: 15px;
+}
+
+/* ======================
+   ELIGIBILITY
+====================== */
+.eligibility ul {
+  max-width: 500px;
+  margin: auto;
+  font-size: 18px;
+}
+
+.eligibility li {
+  margin-bottom: 10px;
+}
+
+/* ======================
+   INTEREST RATES
+====================== */
+.rates table {
+  margin: auto;
+  width: 60%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.rates td {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* ======================
+   TESTIMONIALS
+====================== */
+.testimonials {
+  background: #ffffff;
+  text-align: center;
+}
+
+.testimonials p {
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+/* ======================
+   FAQ
+====================== */
+.faq {
+  max-width: 700px;
+  margin: auto;
+}
+
+.faq p {
+  margin-top: 10px;
+}
+
+/* ======================
+   CTA SECTION
+====================== */
+.cta {
+  background: linear-gradient(135deg, #003d99, #0a58ca);
+  text-align: center;
+  color: white;
+  border-radius: 20px;
+  margin: 40px;
+}
+
+.cta h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+.cta button {
+  background: #ffcc00;
+  color: #003d99;
+  padding: 14px 30px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* ======================
+   FOOTER
+====================== */
+footer {
+  background: #0a2540;
+  color: #ccc;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
+
+/* ======================
+   RESPONSIVE
+====================== */
+@media (max-width: 900px) {
+  section {
+    padding: 40px 20px;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero img {
+    margin-top: 30px;
+    width: 300px;
+  }
+
+  .loan-cards,
+  .why-items {
+    flex-direction: column;
+  }
+}
