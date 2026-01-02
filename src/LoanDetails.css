@@ -1,0 +1,100 @@
+/* Page Wrapper */
+.loan-details-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.4s ease-in-out;
+}
+
+/* Title */
+.loan-details-container h1 {
+  font-size: 32px;
+  margin-bottom: 16px;
+  color: #1f2937;
+}
+
+/* Description */
+.loan-details-container p {
+  font-size: 16px;
+  color: #4b5563;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+/* Meta Information Box */
+.loan-meta {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  margin: 25px 0;
+  border-left: 5px solid #2563eb;
+}
+
+.loan-meta p {
+  font-size: 15px;
+  margin-bottom: 10px;
+  color: #374151;
+}
+
+.loan-meta p strong {
+  color: #111827;
+}
+
+/* Apply Button */
+.loan-details-container .btn {
+  padding: 14px 30px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  transition: all 0.3s ease;
+}
+
+.loan-details-container .btn-primary {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+  color: #ffffff;
+}
+
+.loan-details-container .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
+}
+
+/* Not Found Message */
+.loan-not-found {
+  text-align: center;
+  font-size: 22px;
+  margin-top: 80px;
+  color: #dc2626;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .loan-details-container {
+    margin: 20px;
+    padding: 25px;
+  }
+
+  .loan-details-container h1 {
+    font-size: 26px;
+  }
+
+  .loan-details-container p {
+    font-size: 15px;
+  }
+}
+
+/* Smooth Fade Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
